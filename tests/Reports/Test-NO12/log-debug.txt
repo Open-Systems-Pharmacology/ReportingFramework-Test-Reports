@@ -1,83 +1,83 @@
-23/11/2026 - 04:49:39
+30/11/2026 - 05:11:12
 Simulation file 'Simulation file 'Models/Theophylline (Boeckmann 1994) PO.pkml' successfully loaded' successfully loaded
-23/11/2026 - 04:49:41
+30/11/2026 - 05:11:15
 Simulation results 'tests/Reports/Test-NO12/SimulationResults/PO administration of 320 mg-SimulationResults.csv' successfully loaded
-23/11/2026 - 04:49:41
+30/11/2026 - 05:11:15
 Calculation of PK parameters complete
-23/11/2026 - 04:49:41
+30/11/2026 - 05:11:15
 PK parameters for 'PO administration of 320 mg' saved in 'tests/Reports/Test-NO12/PKAnalysisResults/PO administration of 320 mg-PKAnalysisResults.csv
-23/11/2026 - 04:49:42
+30/11/2026 - 05:11:16
 Table 'tests/Reports/Test-NO12/PKAnalysis/PO_administration_of_320_mg-pk_parameters_PO_administration_of_320_mg.csv' was successfully saved.
-23/11/2026 - 04:49:49
+30/11/2026 - 05:11:21
 Figure 'tests/Reports/Test-NO12/Absorption/PO_administration_of_320_mg-1_absorption_Theophylline.png' was successfully saved.
-23/11/2026 - 04:49:49
+30/11/2026 - 05:11:21
 Table 'tests/Reports/Test-NO12/Absorption/PO_administration_of_320_mg-1_absorption_Theophylline.csv' was successfully saved.
-23/11/2026 - 04:49:59
+30/11/2026 - 05:11:28
 Figure 'tests/Reports/Test-NO12/MassBalance/PO_administration_of_320_mg-2_mass_balance_PO_administration_of_320_mg.png' was successfully saved.
-23/11/2026 - 04:50:00
+30/11/2026 - 05:11:28
 Figure 'tests/Reports/Test-NO12/MassBalance/PO_administration_of_320_mg-3_mass_balance_PO_administration_of_320_mg.png' was successfully saved.
-23/11/2026 - 04:50:01
+30/11/2026 - 05:11:29
 Figure 'tests/Reports/Test-NO12/MassBalance/PO_administration_of_320_mg-4_mass_balance_PO_administration_of_320_mg.png' was successfully saved.
-23/11/2026 - 04:50:02
+30/11/2026 - 05:11:30
 Figure 'tests/Reports/Test-NO12/MassBalance/PO_administration_of_320_mg-5_mass_balance_PO_administration_of_320_mg.png' was successfully saved.
-23/11/2026 - 04:50:03
+30/11/2026 - 05:11:30
 Figure 'tests/Reports/Test-NO12/MassBalance/PO_administration_of_320_mg-6_mass_balance_PO_administration_of_320_mg.png' was successfully saved.
-23/11/2026 - 04:50:03
+30/11/2026 - 05:11:30
 Table 'tests/Reports/Test-NO12/MassBalance/PO_administration_of_320_mg-7_mass_balance_PO_administration_of_320_mg.csv' was successfully saved.
-23/11/2026 - 04:50:03
+30/11/2026 - 05:11:30
 Output 'Organism|PeripheralVenousBlood|Theophylline|Plasma (Peripheral Venous Blood)'. Number of selected observations: 132
-23/11/2026 - 04:50:03
+30/11/2026 - 05:11:30
 '1' applications identified for path 'Organism|PeripheralVenousBlood|Theophylline|Plasma (Peripheral Venous Blood)' in simulation 'Theophylline (Boeckmann 1994) PO_ind'
-23/11/2026 - 04:50:03
+30/11/2026 - 05:11:30
 Time ranges for 'Theophylline (Boeckmann 1994) PO_ind' timeRanges
-23/11/2026 - 04:50:03
+30/11/2026 - 05:11:30
 137 simulated data were included in the analysis between 0 and 26 h.
-23/11/2026 - 04:50:03
+30/11/2026 - 05:11:30
 132 observed data were included in the analysis between 0 and 26 h.
-23/11/2026 - 04:50:04
+30/11/2026 - 05:11:31
 1 values from variable 'Concentration' were negative and removed from the analysis
-23/11/2026 - 04:50:04
+30/11/2026 - 05:11:31
 9 values from variable 'Concentration' were negative and removed from the analysis
-23/11/2026 - 04:50:06
+30/11/2026 - 05:11:32
 3 values were infinite and transformed into missing values (NA)
-23/11/2026 - 04:50:06
+30/11/2026 - 05:11:32
 12 values were missing (NA) from variable 'Residuals' and removed from the analysis
-23/11/2026 - 04:50:06
+30/11/2026 - 05:11:32
 120 residuals data were included in the analysis between 0 and 26 h.
-23/11/2026 - 04:50:09
+30/11/2026 - 05:11:35
 Ignoring unknown parameters: `size`
-23/11/2026 - 04:50:10
+30/11/2026 - 05:11:36
 Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
 Please use `linewidth` instead.
-23/11/2026 - 04:50:10
+30/11/2026 - 05:11:36
 Table 'tests/Reports/Test-NO12/TimeProfiles/PO_administration_of_320_mg-1_time_profile_data.csv' was successfully saved.
-23/11/2026 - 04:50:10
+30/11/2026 - 05:11:36
 Table 'tests/Reports/Test-NO12/TimeProfiles/PO_administration_of_320_mg-2_residuals_data.csv' was successfully saved.
-23/11/2026 - 04:50:11
+30/11/2026 - 05:11:36
 Figure 'tests/Reports/Test-NO12/TimeProfiles/PO_administration_of_320_mg-3_timeProfile_1_total.png' was successfully saved.
-23/11/2026 - 04:50:11
+30/11/2026 - 05:11:37
 Figure 'tests/Reports/Test-NO12/TimeProfiles/PO_administration_of_320_mg-4_timeProfileLog_2_total.png' was successfully saved.
-23/11/2026 - 04:50:12
+30/11/2026 - 05:11:38
 Figure 'tests/Reports/Test-NO12/TimeProfiles/PO_administration_of_320_mg-5_obsVsPred_1_total.png' was successfully saved.
-23/11/2026 - 04:50:13
+30/11/2026 - 05:11:38
 Figure 'tests/Reports/Test-NO12/TimeProfiles/PO_administration_of_320_mg-6_obsVsPredLog_1_total.png' was successfully saved.
-23/11/2026 - 04:50:13
+30/11/2026 - 05:11:39
 Figure 'tests/Reports/Test-NO12/TimeProfiles/PO_administration_of_320_mg-7_resVsPred_1_total.png' was successfully saved.
-23/11/2026 - 04:50:14
+30/11/2026 - 05:11:39
 Figure 'tests/Reports/Test-NO12/TimeProfiles/PO_administration_of_320_mg-8_resVsTime_1_total.png' was successfully saved.
-23/11/2026 - 04:50:15
+30/11/2026 - 05:11:40
 Figure 'tests/Reports/Test-NO12/TimeProfiles/PO_administration_of_320_mg-9_resHisto_1_total.png' was successfully saved.
-23/11/2026 - 04:50:15
+30/11/2026 - 05:11:40
 Figure 'tests/Reports/Test-NO12/TimeProfiles/PO_administration_of_320_mg-10_resQQPlot_1_total.png' was successfully saved.
-23/11/2026 - 04:50:15
+30/11/2026 - 05:11:40
 Reports 'tests/Reports/Test-NO12/appendix-pk-parameters.md', 'tests/Reports/Test-NO12/appendix-absorption.md', 'tests/Reports/Test-NO12/appendix-mass-balance.md', 'tests/Reports/Test-NO12/appendix-time-profile.md' were successfully merged into 'tests/Reports/Test-NO12/Report.md'
-23/11/2026 - 04:50:15
+30/11/2026 - 05:11:40
 In 'tests/Reports/Test-NO12/Report.md', 0.666666666666667 tables and 14 figures were referenced.
-23/11/2026 - 04:50:15
+30/11/2026 - 05:11:40
 In 'tests/Reports/Test-NO12/Report.md', 5 sections were numbered
-23/11/2026 - 04:50:15
+30/11/2026 - 05:11:40
 In 'tests/Reports/Test-NO12/Report.md', table of content of 9 lines was included.
-23/11/2026 - 04:50:15
+30/11/2026 - 05:11:40
 'tests/Reports/Test-NO12/Report.md' already exists. Overwriting 'tests/Reports/Test-NO12/Report.md'.
-23/11/2026 - 04:50:15
+30/11/2026 - 05:11:40
 Reports 'temp-report-title.md', 'tests/Reports/Test-NO12/Report.md' were successfully merged into 'tests/Reports/Test-NO12/Report.md'
