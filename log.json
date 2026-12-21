@@ -110,9 +110,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean",
       "test": "Expected Files",
-      "user": 0.02,
+      "user": 0.01,
       "system": 0,
-      "real": 0.01,
+      "real": 0.03,
       "results": [
         {
           "test": "Expected Files",
@@ -126,8 +126,8 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean",
       "test": "Content of Report",
-      "user": 0.01,
-      "system": 0,
+      "user": 0,
+      "system": 0.03,
       "real": 0.02,
       "results": [
         {
@@ -142,9 +142,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean",
       "test": "Expected Plots",
-      "user": 2.64,
-      "system": 0.19,
-      "real": 2.81,
+      "user": 2.72,
+      "system": 0.33,
+      "real": 3.07,
       "results": [
         {
           "test": "Expected Plots",
@@ -188,9 +188,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean",
       "test": "Expected Simulation Results",
-      "user": 0,
+      "user": 0.02,
       "system": 0,
-      "real": 0,
+      "real": 0.01,
       "results": [
         {
           "test": "Expected Simulation Results",
@@ -204,9 +204,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean",
       "test": "Expected PK Analysis Results",
-      "user": 0,
+      "user": 0.01,
       "system": 0,
-      "real": 0.01,
+      "real": 0,
       "results": [
         {
           "test": "Expected PK Analysis Results",
@@ -220,9 +220,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean",
       "test": "Expected Sensitivity Results",
-      "user": 0.01,
+      "user": 0.02,
       "system": 0,
-      "real": 0.02,
+      "real": 0.01,
       "results": [
         {
           "test": "Expected Sensitivity Results",
@@ -238,7 +238,7 @@
       "test": "Expected Goodness of Fit",
       "user": 0.02,
       "system": 0,
-      "real": 0.01,
+      "real": 0,
       "results": [
         {
           "test": "Expected Goodness of Fit",
@@ -253,8 +253,8 @@
       "context": "Aciclovir-Mean",
       "test": "Expected PK Parameter Tables",
       "user": 0,
-      "system": 0.02,
-      "real": 0,
+      "system": 0.01,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected PK Parameter Tables",
@@ -268,9 +268,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean",
       "test": "Expected Sensitivity Tables",
-      "user": 0,
+      "user": 0.01,
       "system": 0,
-      "real": 0.02,
+      "real": 0,
       "results": [
         {
           "test": "Expected Sensitivity Tables",
@@ -286,7 +286,7 @@
       "test": "Expected Mass Balance Results",
       "user": 0.02,
       "system": 0,
-      "real": 0.01,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Mass Balance Results",
@@ -301,8 +301,8 @@
       "context": "Aciclovir-Mean",
       "test": "Expected Absorption Results",
       "user": 0,
-      "system": 0.01,
-      "real": 0,
+      "system": 0,
+      "real": 0.01,
       "results": [
         {
           "test": "Expected Absorption Results",
@@ -316,7 +316,7 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean",
       "test": "Expected Demography Results",
-      "user": 0,
+      "user": 0.02,
       "system": 0,
       "real": 0,
       "results": [
@@ -332,9 +332,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean-SVG",
       "test": "Expected Files",
-      "user": 0,
-      "system": 0.01,
-      "real": 0.01,
+      "user": 0.03,
+      "system": 0,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Files",
@@ -348,9 +348,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean-SVG",
       "test": "Content of Report",
-      "user": 0.03,
+      "user": 0.01,
       "system": 0,
-      "real": 0.03,
+      "real": 0.02,
       "results": [
         {
           "test": "Content of Report",
@@ -364,9 +364,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean-SVG",
       "test": "Expected Plots",
-      "user": 0.48,
-      "system": 0.13,
-      "real": 0.5,
+      "user": 0.71,
+      "system": 0.32,
+      "real": 0.59,
       "results": [
         {
           "test": "Expected Plots",
@@ -410,9 +410,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean-SVG",
       "test": "Expected Simulation Results",
-      "user": 0.02,
+      "user": 0.01,
       "system": 0,
-      "real": 0.02,
+      "real": 0,
       "results": [
         {
           "test": "Expected Simulation Results",
@@ -426,8 +426,8 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean-SVG",
       "test": "Expected PK Analysis Results",
-      "user": 0.01,
-      "system": 0,
+      "user": 0,
+      "system": 0.02,
       "real": 0,
       "results": [
         {
@@ -442,7 +442,7 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean-SVG",
       "test": "Expected Sensitivity Results",
-      "user": 0.02,
+      "user": 0.03,
       "system": 0,
       "real": 0.02,
       "results": [
@@ -458,9 +458,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean-SVG",
       "test": "Expected Goodness of Fit",
-      "user": 0,
-      "system": 0.01,
-      "real": 0,
+      "user": 0.03,
+      "system": 0,
+      "real": 0.01,
       "results": [
         {
           "test": "Expected Goodness of Fit",
@@ -474,9 +474,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean-SVG",
       "test": "Expected PK Parameter Tables",
-      "user": 0,
-      "system": 0,
-      "real": 0,
+      "user": 0.02,
+      "system": 0.02,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected PK Parameter Tables",
@@ -492,7 +492,7 @@
       "test": "Expected Sensitivity Tables",
       "user": 0,
       "system": 0,
-      "real": 0.01,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Sensitivity Tables",
@@ -506,9 +506,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean-SVG",
       "test": "Expected Mass Balance Results",
-      "user": 0.02,
-      "system": 0,
-      "real": 0.02,
+      "user": 0.01,
+      "system": 0.02,
+      "real": 0.01,
       "results": [
         {
           "test": "Expected Mass Balance Results",
@@ -524,7 +524,7 @@
       "test": "Expected Absorption Results",
       "user": 0,
       "system": 0,
-      "real": 0,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Absorption Results",
@@ -538,7 +538,7 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Mean-SVG",
       "test": "Expected Demography Results",
-      "user": 0.01,
+      "user": 0.03,
       "system": 0,
       "real": 0,
       "results": [
@@ -556,7 +556,7 @@
       "test": "Expected Files",
       "user": 0.01,
       "system": 0,
-      "real": 0.02,
+      "real": 0.01,
       "results": [
         {
           "test": "Expected Files",
@@ -570,9 +570,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Population",
       "test": "Content of Report",
-      "user": 0,
-      "system": 0.02,
-      "real": 0.03,
+      "user": 0.01,
+      "system": 0,
+      "real": 0.04,
       "results": [
         {
           "test": "Content of Report",
@@ -586,9 +586,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Population",
       "test": "Expected Plots",
-      "user": 10.08,
-      "system": 1.54,
-      "real": 11.58,
+      "user": 8.93,
+      "system": 1.24,
+      "real": 10.36,
       "results": [
         {
           "test": "Expected Plots",
@@ -740,9 +740,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Population",
       "test": "Expected Simulation Results",
-      "user": 0.36,
-      "system": 0.03,
-      "real": 0.38,
+      "user": 0.06,
+      "system": 0.01,
+      "real": 0.06,
       "results": [
         {
           "test": "Expected Simulation Results",
@@ -784,8 +784,8 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Population",
       "test": "Expected Sensitivity Results",
-      "user": 0.21,
-      "system": 0.04,
+      "user": 0.16,
+      "system": 0.07,
       "real": 0.23,
       "results": [
         {
@@ -908,9 +908,9 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Population",
       "test": "Expected Goodness of Fit",
-      "user": 0.01,
-      "system": 0,
-      "real": 0.02,
+      "user": 0,
+      "system": 0.02,
+      "real": 0.03,
       "results": [
         {
           "test": "Expected Goodness of Fit",
@@ -930,7 +930,7 @@
       "file": "test-reports.R",
       "context": "Aciclovir-Population",
       "test": "Expected PK Parameter Tables",
-      "user": 0.01,
+      "user": 0.03,
       "system": 0.01,
       "real": 0.05,
       "results": [
@@ -990,7 +990,7 @@
       "test": "Expected Sensitivity Tables",
       "user": 0,
       "system": 0,
-      "real": 0.01,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Sensitivity Tables",
@@ -1005,8 +1005,8 @@
       "context": "Aciclovir-Population",
       "test": "Expected Mass Balance Results",
       "user": 0,
-      "system": 0.01,
-      "real": 0.02,
+      "system": 0.02,
+      "real": 0.01,
       "results": [
         {
           "test": "Expected Mass Balance Results",
@@ -1022,7 +1022,7 @@
       "test": "Expected Absorption Results",
       "user": 0.02,
       "system": 0,
-      "real": 0,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Absorption Results",
@@ -1038,7 +1038,7 @@
       "test": "Expected Demography Results",
       "user": 0,
       "system": 0,
-      "real": 0.01,
+      "real": 0,
       "results": [
         {
           "test": "Expected Demography Results",
@@ -1068,8 +1068,8 @@
       "file": "test-reports.R",
       "context": "Raltegravir-Absorption",
       "test": "Content of Report",
-      "user": 0.02,
-      "system": 0,
+      "user": 0,
+      "system": 0.02,
       "real": 0.01,
       "results": [
         {
@@ -1084,9 +1084,9 @@
       "file": "test-reports.R",
       "context": "Raltegravir-Absorption",
       "test": "Expected Plots",
-      "user": 1,
-      "system": 0.11,
-      "real": 1.13,
+      "user": 1.01,
+      "system": 0.08,
+      "real": 1.09,
       "results": [
         {
           "test": "Expected Plots",
@@ -1108,7 +1108,7 @@
       "test": "Expected Simulation Results",
       "user": 0,
       "system": 0,
-      "real": 0,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Simulation Results",
@@ -1122,9 +1122,9 @@
       "file": "test-reports.R",
       "context": "Raltegravir-Absorption",
       "test": "Expected PK Analysis Results",
-      "user": 0.01,
+      "user": 0.02,
       "system": 0,
-      "real": 0.01,
+      "real": 0,
       "results": [
         {
           "test": "Expected PK Analysis Results",
@@ -1138,7 +1138,7 @@
       "file": "test-reports.R",
       "context": "Raltegravir-Absorption",
       "test": "Expected Sensitivity Results",
-      "user": 0.02,
+      "user": 0,
       "system": 0,
       "real": 0,
       "results": [
@@ -1156,7 +1156,7 @@
       "test": "Expected Goodness of Fit",
       "user": 0,
       "system": 0,
-      "real": 0.02,
+      "real": 0,
       "results": [
         {
           "test": "Expected Goodness of Fit",
@@ -1172,7 +1172,7 @@
       "test": "Expected PK Parameter Tables",
       "user": 0,
       "system": 0,
-      "real": 0,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected PK Parameter Tables",
@@ -1188,7 +1188,7 @@
       "test": "Expected Sensitivity Tables",
       "user": 0,
       "system": 0,
-      "real": 0.01,
+      "real": 0,
       "results": [
         {
           "test": "Expected Sensitivity Tables",
@@ -1219,8 +1219,8 @@
       "context": "Raltegravir-Absorption",
       "test": "Expected Absorption Results",
       "user": 0,
-      "system": 0,
-      "real": 0.02,
+      "system": 0.02,
+      "real": 0,
       "results": [
         {
           "test": "Expected Absorption Results",
@@ -1242,7 +1242,7 @@
       "test": "Expected Demography Results",
       "user": 0,
       "system": 0,
-      "real": 0.01,
+      "real": 0,
       "results": [
         {
           "test": "Expected Demography Results",
@@ -1256,9 +1256,9 @@
       "file": "test-reports.R",
       "context": "Raltegravir-Mass-Balance",
       "test": "Expected Files",
-      "user": 0,
+      "user": 0.01,
       "system": 0,
-      "real": 0.01,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Files",
@@ -1272,9 +1272,9 @@
       "file": "test-reports.R",
       "context": "Raltegravir-Mass-Balance",
       "test": "Content of Report",
-      "user": 0.01,
+      "user": 0.02,
       "system": 0,
-      "real": 0.03,
+      "real": 0.01,
       "results": [
         {
           "test": "Content of Report",
@@ -1288,9 +1288,9 @@
       "file": "test-reports.R",
       "context": "Raltegravir-Mass-Balance",
       "test": "Expected Plots",
-      "user": 4.16,
-      "system": 0.73,
-      "real": 4.91,
+      "user": 3.9,
+      "system": 0.89,
+      "real": 4.81,
       "results": [
         {
           "test": "Expected Plots",
@@ -1376,7 +1376,7 @@
       "test": "Expected PK Analysis Results",
       "user": 0.01,
       "system": 0,
-      "real": 0.02,
+      "real": 0,
       "results": [
         {
           "test": "Expected PK Analysis Results",
@@ -1422,7 +1422,7 @@
       "file": "test-reports.R",
       "context": "Raltegravir-Mass-Balance",
       "test": "Expected PK Parameter Tables",
-      "user": 0.02,
+      "user": 0.01,
       "system": 0,
       "real": 0,
       "results": [
@@ -1454,8 +1454,8 @@
       "file": "test-reports.R",
       "context": "Raltegravir-Mass-Balance",
       "test": "Expected Mass Balance Results",
-      "user": 0.05,
-      "system": 0,
+      "user": 0.03,
+      "system": 0.02,
       "real": 0.06,
       "results": [
         {
@@ -1476,7 +1476,7 @@
       "file": "test-reports.R",
       "context": "Raltegravir-Mass-Balance",
       "test": "Expected Absorption Results",
-      "user": 0.01,
+      "user": 0.02,
       "system": 0,
       "real": 0,
       "results": [
@@ -1494,7 +1494,7 @@
       "test": "Expected Demography Results",
       "user": 0,
       "system": 0,
-      "real": 0.02,
+      "real": 0,
       "results": [
         {
           "test": "Expected Demography Results",
@@ -1508,9 +1508,9 @@
       "file": "test-reports.R",
       "context": "Test-NO7",
       "test": "Expected Files",
-      "user": 0.01,
+      "user": 0,
       "system": 0,
-      "real": 0.02,
+      "real": 0.01,
       "results": [
         {
           "test": "Expected Files",
@@ -1524,9 +1524,9 @@
       "file": "test-reports.R",
       "context": "Test-NO7",
       "test": "Content of Report",
-      "user": 0.03,
+      "user": 0.01,
       "system": 0,
-      "real": 0.03,
+      "real": 0.02,
       "results": [
         {
           "test": "Content of Report",
@@ -1540,9 +1540,9 @@
       "file": "test-reports.R",
       "context": "Test-NO7",
       "test": "Expected Plots",
-      "user": 3.8,
-      "system": 0.64,
-      "real": 4.48,
+      "user": 3.72,
+      "system": 0.5,
+      "real": 4.25,
       "results": [
         {
           "test": "Expected Plots",
@@ -1598,9 +1598,9 @@
       "file": "test-reports.R",
       "context": "Test-NO7",
       "test": "Expected Simulation Results",
-      "user": 0.01,
+      "user": 0,
       "system": 0,
-      "real": 0.02,
+      "real": 0,
       "results": [
         {
           "test": "Expected Simulation Results",
@@ -1614,9 +1614,9 @@
       "file": "test-reports.R",
       "context": "Test-NO7",
       "test": "Expected PK Analysis Results",
-      "user": 0,
-      "system": 0.01,
-      "real": 0.01,
+      "user": 0.02,
+      "system": 0,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected PK Analysis Results",
@@ -1630,7 +1630,7 @@
       "file": "test-reports.R",
       "context": "Test-NO7",
       "test": "Expected Sensitivity Results",
-      "user": 0.02,
+      "user": 0,
       "system": 0,
       "real": 0,
       "results": [
@@ -1646,7 +1646,7 @@
       "file": "test-reports.R",
       "context": "Test-NO7",
       "test": "Expected Goodness of Fit",
-      "user": 0.01,
+      "user": 0,
       "system": 0,
       "real": 0.01,
       "results": [
@@ -1670,7 +1670,7 @@
       "test": "Expected PK Parameter Tables",
       "user": 0,
       "system": 0.02,
-      "real": 0,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected PK Parameter Tables",
@@ -1684,7 +1684,7 @@
       "file": "test-reports.R",
       "context": "Test-NO7",
       "test": "Expected Sensitivity Tables",
-      "user": 0.02,
+      "user": 0.01,
       "system": 0,
       "real": 0,
       "results": [
@@ -1716,7 +1716,7 @@
       "file": "test-reports.R",
       "context": "Test-NO7",
       "test": "Expected Absorption Results",
-      "user": 0.01,
+      "user": 0,
       "system": 0,
       "real": 0,
       "results": [
@@ -1748,9 +1748,9 @@
       "file": "test-reports.R",
       "context": "Test-NO8",
       "test": "Expected Files",
-      "user": 0.03,
+      "user": 0.02,
       "system": 0,
-      "real": 0.03,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Files",
@@ -1764,7 +1764,7 @@
       "file": "test-reports.R",
       "context": "Test-NO8",
       "test": "Content of Report",
-      "user": 0.03,
+      "user": 0.02,
       "system": 0,
       "real": 0.03,
       "results": [
@@ -1780,9 +1780,9 @@
       "file": "test-reports.R",
       "context": "Test-NO8",
       "test": "Expected Plots",
-      "user": 14.8,
-      "system": 1.98,
-      "real": 16.81,
+      "user": 11.7,
+      "system": 1.31,
+      "real": 13.06,
       "results": [
         {
           "test": "Expected Plots",
@@ -1988,7 +1988,7 @@
       "file": "test-reports.R",
       "context": "Test-NO8",
       "test": "Expected Simulation Results",
-      "user": 0.01,
+      "user": 0,
       "system": 0,
       "real": 0.02,
       "results": [
@@ -2004,9 +2004,9 @@
       "file": "test-reports.R",
       "context": "Test-NO8",
       "test": "Expected PK Analysis Results",
-      "user": 0,
-      "system": 0.02,
-      "real": 0.01,
+      "user": 0.02,
+      "system": 0,
+      "real": 0,
       "results": [
         {
           "test": "Expected PK Analysis Results",
@@ -2020,9 +2020,9 @@
       "file": "test-reports.R",
       "context": "Test-NO8",
       "test": "Expected Sensitivity Results",
-      "user": 0.02,
+      "user": 0,
       "system": 0,
-      "real": 0,
+      "real": 0.01,
       "results": [
         {
           "test": "Expected Sensitivity Results",
@@ -2036,8 +2036,8 @@
       "file": "test-reports.R",
       "context": "Test-NO8",
       "test": "Expected Goodness of Fit",
-      "user": 0.02,
-      "system": 0,
+      "user": 0,
+      "system": 0.02,
       "real": 0,
       "results": [
         {
@@ -2053,8 +2053,8 @@
       "context": "Test-NO8",
       "test": "Expected PK Parameter Tables",
       "user": 0.01,
-      "system": 0.05,
-      "real": 0.07,
+      "system": 0.01,
+      "real": 0.05,
       "results": [
         {
           "test": "Expected PK Parameter Tables",
@@ -2135,8 +2135,8 @@
       "context": "Test-NO8",
       "test": "Expected Sensitivity Tables",
       "user": 0,
-      "system": 0,
-      "real": 0.01,
+      "system": 0.03,
+      "real": 0,
       "results": [
         {
           "test": "Expected Sensitivity Tables",
@@ -2152,7 +2152,7 @@
       "test": "Expected Mass Balance Results",
       "user": 0,
       "system": 0,
-      "real": 0.02,
+      "real": 0.01,
       "results": [
         {
           "test": "Expected Mass Balance Results",
@@ -2167,8 +2167,8 @@
       "context": "Test-NO8",
       "test": "Expected Absorption Results",
       "user": 0,
-      "system": 0.02,
-      "real": 0.01,
+      "system": 0,
+      "real": 0,
       "results": [
         {
           "test": "Expected Absorption Results",
@@ -2182,7 +2182,7 @@
       "file": "test-reports.R",
       "context": "Test-NO8",
       "test": "Expected Demography Results",
-      "user": 0.01,
+      "user": 0.02,
       "system": 0,
       "real": 0,
       "results": [
@@ -2198,9 +2198,9 @@
       "file": "test-reports.R",
       "context": "Test-NO9",
       "test": "Expected Files",
-      "user": 0.01,
+      "user": 0.03,
       "system": 0,
-      "real": 0.01,
+      "real": 0.03,
       "results": [
         {
           "test": "Expected Files",
@@ -2214,9 +2214,9 @@
       "file": "test-reports.R",
       "context": "Test-NO9",
       "test": "Content of Report",
-      "user": 0.01,
+      "user": 0.03,
       "system": 0,
-      "real": 0.02,
+      "real": 0.03,
       "results": [
         {
           "test": "Content of Report",
@@ -2230,9 +2230,9 @@
       "file": "test-reports.R",
       "context": "Test-NO9",
       "test": "Expected Plots",
-      "user": 6.78,
-      "system": 0.92,
-      "real": 7.75,
+      "user": 7.78,
+      "system": 1.13,
+      "real": 8.99,
       "results": [
         {
           "test": "Expected Plots",
@@ -2362,7 +2362,7 @@
       "test": "Expected Simulation Results",
       "user": 0.02,
       "system": 0,
-      "real": 0.01,
+      "real": 0.03,
       "results": [
         {
           "test": "Expected Simulation Results",
@@ -2394,9 +2394,9 @@
       "file": "test-reports.R",
       "context": "Test-NO9",
       "test": "Expected PK Analysis Results",
-      "user": 0,
-      "system": 0.02,
-      "real": 0.02,
+      "user": 0.02,
+      "system": 0,
+      "real": 0.03,
       "results": [
         {
           "test": "Expected PK Analysis Results",
@@ -2428,7 +2428,7 @@
       "file": "test-reports.R",
       "context": "Test-NO9",
       "test": "Expected Sensitivity Results",
-      "user": 0,
+      "user": 0.01,
       "system": 0,
       "real": 0.01,
       "results": [
@@ -2444,9 +2444,9 @@
       "file": "test-reports.R",
       "context": "Test-NO9",
       "test": "Expected Goodness of Fit",
-      "user": 0,
-      "system": 0.01,
-      "real": 0.02,
+      "user": 0.03,
+      "system": 0,
+      "real": 0.03,
       "results": [
         {
           "test": "Expected Goodness of Fit",
@@ -2478,9 +2478,9 @@
       "file": "test-reports.R",
       "context": "Test-NO9",
       "test": "Expected PK Parameter Tables",
-      "user": 0,
-      "system": 0.02,
-      "real": 0.02,
+      "user": 0.02,
+      "system": 0.03,
+      "real": 0.05,
       "results": [
         {
           "test": "Expected PK Parameter Tables",
@@ -2525,8 +2525,8 @@
       "context": "Test-NO9",
       "test": "Expected Sensitivity Tables",
       "user": 0,
-      "system": 0,
-      "real": 0.01,
+      "system": 0.01,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Sensitivity Tables",
@@ -2540,8 +2540,8 @@
       "file": "test-reports.R",
       "context": "Test-NO9",
       "test": "Expected Mass Balance Results",
-      "user": 0,
-      "system": 0.01,
+      "user": 0.01,
+      "system": 0,
       "real": 0,
       "results": [
         {
@@ -2558,7 +2558,7 @@
       "test": "Expected Absorption Results",
       "user": 0,
       "system": 0,
-      "real": 0.02,
+      "real": 0,
       "results": [
         {
           "test": "Expected Absorption Results",
@@ -2574,7 +2574,7 @@
       "test": "Expected Demography Results",
       "user": 0,
       "system": 0,
-      "real": 0,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Demography Results",
@@ -2604,8 +2604,8 @@
       "file": "test-reports.R",
       "context": "Test-NO10",
       "test": "Content of Report",
-      "user": 0,
-      "system": 0.03,
+      "user": 0.02,
+      "system": 0,
       "real": 0.02,
       "results": [
         {
@@ -2620,9 +2620,9 @@
       "file": "test-reports.R",
       "context": "Test-NO10",
       "test": "Expected Plots",
-      "user": 145.43,
-      "system": 19.81,
-      "real": 165.71,
+      "user": 153.41,
+      "system": 25.12,
+      "real": 179.22,
       "results": [
         {
           "test": "Expected Plots",
@@ -4840,7 +4840,7 @@
       "test": "Expected Simulation Results",
       "user": 0.02,
       "system": 0,
-      "real": 0.02,
+      "real": 0.03,
       "results": [
         {
           "test": "Expected Simulation Results",
@@ -4872,7 +4872,7 @@
       "file": "test-reports.R",
       "context": "Test-NO10",
       "test": "Expected PK Analysis Results",
-      "user": 0.03,
+      "user": 0.01,
       "system": 0,
       "real": 0.01,
       "results": [
@@ -4906,7 +4906,7 @@
       "file": "test-reports.R",
       "context": "Test-NO10",
       "test": "Expected Sensitivity Results",
-      "user": 0,
+      "user": 0.02,
       "system": 0,
       "real": 0,
       "results": [
@@ -4922,9 +4922,9 @@
       "file": "test-reports.R",
       "context": "Test-NO10",
       "test": "Expected Goodness of Fit",
-      "user": 0.03,
-      "system": 0,
-      "real": 0.01,
+      "user": 0,
+      "system": 0.02,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Goodness of Fit",
@@ -4956,9 +4956,9 @@
       "file": "test-reports.R",
       "context": "Test-NO10",
       "test": "Expected PK Parameter Tables",
-      "user": 0.03,
-      "system": 0.04,
-      "real": 0.05,
+      "user": 0.06,
+      "system": 0,
+      "real": 0.06,
       "results": [
         {
           "test": "Expected PK Parameter Tables",
@@ -5056,7 +5056,7 @@
       "test": "Expected Mass Balance Results",
       "user": 0,
       "system": 0,
-      "real": 0.02,
+      "real": 0,
       "results": [
         {
           "test": "Expected Mass Balance Results",
@@ -5088,7 +5088,7 @@
       "test": "Expected Demography Results",
       "user": 0,
       "system": 0,
-      "real": 0.01,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Demography Results",
@@ -5102,9 +5102,9 @@
       "file": "test-reports.R",
       "context": "Test-NO11",
       "test": "Expected Files",
-      "user": 0.01,
+      "user": 0.02,
       "system": 0,
-      "real": 0.02,
+      "real": 0.01,
       "results": [
         {
           "test": "Expected Files",
@@ -5134,9 +5134,9 @@
       "file": "test-reports.R",
       "context": "Test-NO11",
       "test": "Expected Plots",
-      "user": 3.46,
-      "system": 0.38,
-      "real": 3.83,
+      "user": 4.02,
+      "system": 0.44,
+      "real": 4.44,
       "results": [
         {
           "test": "Expected Plots",
@@ -5192,9 +5192,9 @@
       "file": "test-reports.R",
       "context": "Test-NO11",
       "test": "Expected Simulation Results",
-      "user": 0,
+      "user": 0.01,
       "system": 0,
-      "real": 0.01,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Simulation Results",
@@ -5210,7 +5210,7 @@
       "test": "Expected PK Analysis Results",
       "user": 0.02,
       "system": 0,
-      "real": 0.02,
+      "real": 0,
       "results": [
         {
           "test": "Expected PK Analysis Results",
@@ -5240,9 +5240,9 @@
       "file": "test-reports.R",
       "context": "Test-NO11",
       "test": "Expected Goodness of Fit",
-      "user": 0.01,
-      "system": 0,
-      "real": 0.01,
+      "user": 0,
+      "system": 0.02,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Goodness of Fit",
@@ -5264,7 +5264,7 @@
       "test": "Expected PK Parameter Tables",
       "user": 0,
       "system": 0.01,
-      "real": 0.02,
+      "real": 0,
       "results": [
         {
           "test": "Expected PK Parameter Tables",
@@ -5280,7 +5280,7 @@
       "test": "Expected Sensitivity Tables",
       "user": 0.02,
       "system": 0,
-      "real": 0.01,
+      "real": 0,
       "results": [
         {
           "test": "Expected Sensitivity Tables",
@@ -5310,7 +5310,7 @@
       "file": "test-reports.R",
       "context": "Test-NO11",
       "test": "Expected Absorption Results",
-      "user": 0,
+      "user": 0.01,
       "system": 0,
       "real": 0,
       "results": [
@@ -5342,9 +5342,9 @@
       "file": "test-reports.R",
       "context": "Test-NO12",
       "test": "Expected Files",
-      "user": 0.04,
+      "user": 0.02,
       "system": 0,
-      "real": 0.02,
+      "real": 0.04,
       "results": [
         {
           "test": "Expected Files",
@@ -5358,9 +5358,9 @@
       "file": "test-reports.R",
       "context": "Test-NO12",
       "test": "Content of Report",
-      "user": 0,
-      "system": 0.02,
-      "real": 0.03,
+      "user": 0.03,
+      "system": 0,
+      "real": 0.01,
       "results": [
         {
           "test": "Content of Report",
@@ -5374,9 +5374,9 @@
       "file": "test-reports.R",
       "context": "Test-NO12",
       "test": "Expected Plots",
-      "user": 4.64,
-      "system": 0.67,
-      "real": 5.34,
+      "user": 4.8,
+      "system": 0.8,
+      "real": 5.61,
       "results": [
         {
           "test": "Expected Plots",
@@ -5485,7 +5485,7 @@
       "context": "Test-NO12",
       "test": "Expected PK Analysis Results",
       "user": 0,
-      "system": 0.02,
+      "system": 0,
       "real": 0,
       "results": [
         {
@@ -5502,7 +5502,7 @@
       "test": "Expected Sensitivity Results",
       "user": 0,
       "system": 0,
-      "real": 0,
+      "real": 0.01,
       "results": [
         {
           "test": "Expected Sensitivity Results",
@@ -5517,7 +5517,7 @@
       "context": "Test-NO12",
       "test": "Expected Goodness of Fit",
       "user": 0,
-      "system": 0.02,
+      "system": 0.01,
       "real": 0.02,
       "results": [
         {
@@ -5571,8 +5571,8 @@
       "context": "Test-NO12",
       "test": "Expected Mass Balance Results",
       "user": 0,
-      "system": 0,
-      "real": 0.01,
+      "system": 0.02,
+      "real": 0.02,
       "results": [
         {
           "test": "Expected Mass Balance Results",
@@ -5588,7 +5588,7 @@
       "test": "Expected Absorption Results",
       "user": 0,
       "system": 0,
-      "real": 0.02,
+      "real": 0.01,
       "results": [
         {
           "test": "Expected Absorption Results",
